@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chuck — Supernatural</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/elenco.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="site-header">
+  <a class="logo-wrap" href="index.html">
+    <svg class="logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="47" stroke="#9b1c1c" stroke-width="1.5"/>
+      <circle cx="50" cy="50" r="42" stroke="#9b1c1c" stroke-width=".5" stroke-dasharray="3 2"/>
+      <polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39" stroke="#c9913a" stroke-width="1.2" fill="none"/>
+      <circle cx="50" cy="50" r="18" stroke="#9b1c1c" stroke-width=".8"/>
+      <line x1="50" y1="3" x2="50" y2="97" stroke="#9b1c1c" stroke-width=".3" opacity=".4"/>
+      <line x1="3" y1="50" x2="97" y2="50" stroke="#9b1c1c" stroke-width=".3" opacity=".4"/>
+      <circle cx="50" cy="50" r="3" fill="#c9913a" opacity=".8"/>
+    </svg>
+    <div class="logo-text">Supernatural<span class="logo-sub">Desde 2005</span></div>
+  </a>
+  <nav class="nav-desktop">
+    <a href="index.html">Home</a>
+    <div class="nav-dropdown">
+      <a href="#" class="active">Elenco <span class="drop-arrow">▾</span></a>
+      <div class="dropdown-panel">
+        <a href="elenco-dean.html">Dean Winchester</a>
+        <a href="elenco-sam.html">Sam Winchester</a>
+        <a href="elenco-castiel.html">Castiel</a>
+        <a href="elenco-john.html">John Winchester</a>
+        <a href="elenco-bobby.html">Bobby Singer</a>
+        <a href="elenco-lucifer.html">Lucifer</a>
+        <a href="elenco-crowley.html">Crowley</a>
+        <a href="elenco-azazel.html">Azazel</a>
+        <a href="elenco-chuck.html">Chuck</a>
+      </div>
+    </div>
+    <a href="galeria.html">Galería</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+  <button class="hamburger" id="ham-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mob-nav">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<nav class="nav-mobile" id="mob-nav" aria-hidden="true">
+  <a href="index.html">Home</a>
+  <a href="#" class="mob-elenco-toggle active">Elenco <span class="mob-arrow">▾</span></a>
+  <div class="mob-sub">
+  <a href="elenco-dean.html">Dean Winchester</a>
+  <a href="elenco-sam.html">Sam Winchester</a>
+  <a href="elenco-castiel.html">Castiel</a>
+  <a href="elenco-john.html">John Winchester</a>
+  <a href="elenco-bobby.html">Bobby Singer</a>
+  <a href="elenco-lucifer.html">Lucifer</a>
+  <a href="elenco-crowley.html">Crowley</a>
+  <a href="elenco-azazel.html">Azazel</a>
+  <a href="elenco-chuck.html">Chuck</a>
+  </div>
+  <a href="galeria.html">Galería</a>
+  <a href="contacto.html">Contacto</a>
+</nav>
+
+<!-- CHARACTER HERO -->
+<section class="char-hero">
+  <div class="char-hero-bg" style="background-image: url('img/casting/chuck.webp');"></div>
+  <div class="char-hero-vignette"></div>
+  <div class="char-hero-grid"></div>
+  <svg class="char-hero-seal" viewBox="0 0 500 500" fill="none">
+    <circle cx="250" cy="250" r="240" stroke="#c9913a" stroke-width="2"/>
+    <circle cx="250" cy="250" r="210" stroke="#c9913a" stroke-width=".6"/>
+    <circle cx="250" cy="250" r="175" stroke="#9b1c1c" stroke-width="1.5"/>
+    <polygon points="250,30 310,195 490,195 345,295 400,460 250,360 100,460 155,295 10,195 190,195" stroke="#c9913a" stroke-width="2" fill="none"/>
+    <circle cx="250" cy="250" r="80" stroke="#9b1c1c" stroke-width="1"/>
+    <circle cx="250" cy="250" r="55" stroke="#c9913a" stroke-width=".5" stroke-dasharray="4 3"/>
+  </svg>
+  <div class="char-hero-content">
+    <span class="char-hero-eyebrow">¿Profeta? · ¿Escritor? · ¿O algo más?</span>
+    <h1 class="char-hero-name">Chuck</h1>
+    <p class="char-hero-role">Lo que escribes... sucede.</p>
+  </div>
+</section>
+
+<!-- CHARACTER INFO -->
+<section class="char-info-section">
+  <div class="char-info-inner">
+    <div class="char-data-panel">
+      <div class="char-data-block">
+        <div class="data-row">
+          <span class="data-key">Actor</span>
+          <div class="data-val">Rob Benedict</div>
+        </div>
+        <div class="data-row">
+          <span class="data-key">Raza</span>
+          <div class="data-val">¿Humano?</div>
+        </div>
+        <div class="data-row">
+          <span class="data-key">Ocupación</span>
+          <div class="data-val">¿Escritor?</div>
+        </div>
+        <div class="data-row">
+          <span class="data-key">Habilidades</span>
+          <div class="data-val"><div class="skills-chips"><span class="skill-chip">¿Ninguna?</span><span class="skill-chip">... o tal vez todas</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="char-bio">
+      <span class="char-bio-label">Biografía del Personaje</span>
+      <h2>El Profeta de Dios</h2>
+      <p class="char-bio-text">Chuck es presentado como el profeta de Dios encargado de escribir las historias de los hermanos Winchester para que queden grabadas para toda la eternidad. Todo lo que escribe se debe a que suele tener revelaciones divinas que le muestran los sucesos futuros y los que deberá plasmar en libros. Pero este humano guarda muchas apariencias: tiene conocimiento absoluto de los sucesos futuros y actitudes extrañas... ¿Acaso será quien dice ser?</p>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="char-quote-section">
+  <div class="char-quote-inner">
+    <div class="char-quote-icon">✦</div>
+    <blockquote>"No me estoy escondiendo. Simplemente estoy cansado de ver fracasar mis experimentos."</blockquote>
+    <cite>— Chuck, Supernatural</cite>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-top">
+    <div class="footer-col">
+      <div class="logo-wrap" style="margin-bottom:.9rem;">
+        <svg class="logo-icon" style="width:40px;height:40px;" viewBox="0 0 100 100" fill="none">
+          <circle cx="50" cy="50" r="47" stroke="#9b1c1c" stroke-width="1.5"/>
+          <polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39" stroke="#c9913a" stroke-width="1.2" fill="none"/>
+          <circle cx="50" cy="50" r="18" stroke="#9b1c1c" stroke-width=".8"/>
+          <circle cx="50" cy="50" r="3" fill="#c9913a" opacity=".8"/>
+        </svg>
+        <div class="logo-text" style="font-size:.95rem;">Supernatural<span class="logo-sub">La Serie Definitiva</span></div>
+      </div>
+      <p class="footer-tagline">"Saving people, hunting things — the family business."<br/>Un tributo a la serie que definió una generación.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="elenco-dean.html">Elenco</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>La Serie</h4>
+      <ul>
+        <li><a href="galeria.html#personajes">Personajes</a></li>
+        <li><a href="galeria.html#criaturas">Criaturas</a></li>
+        <li><a href="galeria.html#momentos">Momentos</a></li>
+        <li><a href="#">Universo Expandido</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Elenco</h4>
+      <ul>
+        <li><a href="elenco-dean.html">Dean Winchester</a></li>
+        <li><a href="elenco-sam.html">Sam Winchester</a></li>
+        <li><a href="elenco-castiel.html">Castiel</a></li>
+        <li><a href="elenco-john.html">John Winchester</a></li>
+        <li><a href="elenco-bobby.html">Bobby Singer</a></li>
+        <li><a href="elenco-lucifer.html">Lucifer</a></li>
+        <li><a href="elenco-crowley.html">Crowley</a></li>
+        <li><a href="elenco-azazel.html">Azazel</a></li>
+        <li><a href="elenco-chuck.html">Chuck</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2025 SupernaturalSerie.com — Todos los derechos reservados.</p>
+    <p class="footer-credits">Diseñado con ♥ por <span>SPN Fan Dev</span> · Contenido fan-made</p>
+  </div>
+  <p class="footer-disclaimer">Este sitio es un proyecto fan-made sin fines de lucro. Supernatural, sus personajes e imágenes son propiedad de Warner Bros. Television, Kripke Enterprises y The CW Network.</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/elenco.js"></script>
+</body>
+</html>

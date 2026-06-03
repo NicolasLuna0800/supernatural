@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supernatural</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/elenco.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="site-header">
+  <a class="logo-wrap" href="#">
+    <svg class="logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="47" stroke="#9b1c1c" stroke-width="1.5"/>
+      <circle cx="50" cy="50" r="42" stroke="#9b1c1c" stroke-width=".5" stroke-dasharray="3 2"/>
+      <polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39" stroke="#c9913a" stroke-width="1.2" fill="none"/>
+      <circle cx="50" cy="50" r="18" stroke="#9b1c1c" stroke-width=".8"/>
+      <line x1="50" y1="3" x2="50" y2="97" stroke="#9b1c1c" stroke-width=".3" opacity=".4"/>
+      <line x1="3" y1="50" x2="97" y2="50" stroke="#9b1c1c" stroke-width=".3" opacity=".4"/>
+      <circle cx="50" cy="50" r="3" fill="#c9913a" opacity=".8"/>
+    </svg>
+    <div class="logo-text">Supernatural<span class="logo-sub">Desde 2005</span></div>
+  </a>
+  <nav class="nav-desktop">
+    <a href="index.html" class="active">Home</a>
+    <div class="nav-dropdown">
+      <a href="elenco-dean.html">Elenco <span class="drop-arrow">▾</span></a>
+            <div class="dropdown-panel">
+        <a href="elenco-dean.html">Dean Winchester</a>
+        <a href="elenco-sam.html">Sam Winchester</a>
+        <a href="elenco-castiel.html">Castiel</a>
+        <a href="elenco-john.html">John Winchester</a>
+        <a href="elenco-bobby.html">Bobby Singer</a>
+        <a href="elenco-lucifer.html">Lucifer</a>
+        <a href="elenco-crowley.html">Crowley</a>
+        <a href="elenco-azazel.html">Azazel</a>
+        <a href="elenco-chuck.html">Chuck</a>
+      </div>
+    </div>
+    <a href="galeria.html">Galería</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+  <button class="hamburger" id="ham-btn" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mob-nav">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<nav class="nav-mobile" id="mob-nav" aria-hidden="true">
+  <a href="index.html" class="active">Home</a>
+  <a href="#" class="mob-elenco-toggle">Elenco <span class="mob-arrow">▾</span></a>
+    <div class="mob-sub">
+  <a href="elenco-dean.html">Dean Winchester</a>
+  <a href="elenco-sam.html">Sam Winchester</a>
+  <a href="elenco-castiel.html">Castiel</a>
+  <a href="elenco-john.html">John Winchester</a>
+  <a href="elenco-bobby.html">Bobby Singer</a>
+  <a href="elenco-lucifer.html">Lucifer</a>
+  <a href="elenco-crowley.html">Crowley</a>
+  <a href="elenco-azazel.html">Azazel</a>
+  <a href="elenco-chuck.html">Chuck</a>
+  </div>
+  <a href="galeria.html">Galería</a>
+  <a href="contacto.html">Contacto</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-photo"></div>
+  <div class="hero-vignette"></div>
+  <div class="hero-grid"></div>
+  <svg class="hero-seal" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="250" cy="250" r="240" stroke="#c9913a" stroke-width="2"/>
+    <circle cx="250" cy="250" r="220" stroke="#c9913a" stroke-width=".5"/>
+    <circle cx="250" cy="250" r="180" stroke="#9b1c1c" stroke-width="1.5"/>
+    <polygon points="250,30 310,195 490,195 345,295 400,460 250,360 100,460 155,295 10,195 190,195" stroke="#c9913a" stroke-width="2" fill="none"/>
+    <circle cx="250" cy="250" r="80" stroke="#9b1c1c" stroke-width="1"/>
+    <circle cx="250" cy="250" r="60" stroke="#c9913a" stroke-width=".5" stroke-dasharray="4 3"/>
+    <g stroke="#c9913a" stroke-width="1.5" opacity=".6">
+      <line x1="250" y1="10" x2="250" y2="30"/><line x1="244" y1="10" x2="256" y2="10"/>
+      <line x1="490" y1="250" x2="470" y2="250"/><line x1="490" y1="244" x2="490" y2="256"/>
+      <line x1="10"  y1="250" x2="30"  y2="250"/><line x1="10"  y1="244" x2="10"  y2="256"/>
+      <line x1="250" y1="490" x2="250" y2="470"/><line x1="244" y1="490" x2="256" y2="490"/>
+    </g>
+  </svg>
+  <div class="hero-content">
+    <span class="hero-eyebrow">Eric Kripke presenta</span>
+    <h1 class="hero-title">Supernatural</h1>
+    <p class="hero-subtitle">Saving People · Hunting Things · The Family Business</p>
+    <p class="hero-desc">Dos hermanos. Una vieja Impala negra. Demonios, ángeles y todo lo que acecha en la oscuridad. La historia de los Winchester es la que no podrás dejar de ver.</p>
+    <div class="hero-cta">
+      <a href="#about" class="btn btn-primary">Descubrir la Serie</a>
+      <a href="#why"   class="btn btn-outline">¿Por qué verla?</a>
+    </div>
+  </div>
+  <div class="hero-scroll"><div class="scroll-line"></div><span>Scroll</span></div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-inner">
+    <div class="about-text">
+      <span class="section-label">La Historia</span>
+      <h2 class="section-title">Un Viaje Por Las Sombras De América</h2>
+      <p>Todo comenzó una noche de 1983, cuando algo sobrenatural irrumpió en la vida de la familia Winchester y la cambió para siempre. Veintidós años después, Sam y Dean —dos hermanos marcados por esa pérdida— recorren las carreteras de los Estados Unidos en una majestuosa Chevrolet Impala negra del '67, cazando todo aquello que la gente prefiere no creer que existe.</p>
+      <p>Fantasmas, vampiros, wendigos, demonios, ángeles caídos y dioses olvidados: la mitología de <em>Supernatural</em> construye un universo oscuro, profundo y adictivo que mezcla el horror clásico americano con un drama familiar de una carga emocional devastadora.</p>
+      <p>Creada por Eric Kripke y emitida por The CW entre 2005 y 2020, la serie se convirtió en un fenómeno cultural con 15 temporadas y más de 320 episodios que la consolidaron como una de las producciones fantásticas más queridas de la televisión moderna.</p>
+    </div>
+    <div class="about-image-wrap">
+      <img class="about-img" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=70" alt="Carretera oscura y misteriosa" loading="lazy"/>
+      <span class="about-tag">Desde 2005 · 15 Temporadas</span>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="stats-inner">
+    <div class="stat-item"><span class="stat-num">15</span><span class="stat-label">Temporadas</span></div>
+    <div class="stat-item"><span class="stat-num">327</span><span class="stat-label">Episodios</span></div>
+    <div class="stat-item"><span class="stat-num">2005</span><span class="stat-label">Año de Estreno</span></div>
+    <div class="stat-item"><span class="stat-num">8.4</span><span class="stat-label">IMDb Rating</span></div>
+  </div>
+</section>
+
+<!-- WHY WATCH -->
+<section class="why" id="why">
+  <div class="why-inner">
+    <div class="why-header">
+      <span class="section-label">Por Qué Verla</span>
+      <h2 class="section-title">No Es Solo Una Serie De Terror</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card"><span class="why-num">01</span><h3>Hermandad Real</h3><p>El vínculo entre Sam y Dean Winchester es el corazón de todo. Sus peleas, sacrificios y amor incondicional crean uno de los dúos más auténticos de la historia de la televisión.</p></div>
+      <div class="why-card"><span class="why-num">02</span><h3>Mitología Épica</h3><p>Desde el folklore americano hasta la cosmología bíblica: demonios, ángeles, Dios, el Diablo y criaturas de cada rincón de la mitología mundial. Un universo que crece cada temporada.</p></div>
+      <div class="why-card"><span class="why-num">03</span><h3>Humor Negro</h3><p>Supernatural domina el difícil arte del equilibrio: episodios devastadores alternan con capítulos cómicos y meta-referencias que te harán reír a carcajadas.</p></div>
+      <div class="why-card"><span class="why-num">04</span><h3>15 Años De Evolución</h3><p>Los personajes crecen, cambian y se rompen de formas que pocos shows se atreven. No verás al mismo Sam y Dean del piloto cuando llegues al final.</p></div>
+      <div class="why-card"><span class="why-num">05</span><h3>Banda Sonora Legendaria</h3><p>Classic rock de Led Zeppelin, AC/DC y Kansas acompañan cada escena de acción. "Carry On Wayward Son" es el himno de cada final de temporada.</p></div>
+      <div class="why-card"><span class="why-num">06</span><h3>El Final Que Merece</h3><p>Supernatural tuvo el lujo de decidir cuándo y cómo terminar. Un cierre deliberado, emocional y honesto con todo lo que construyó durante 15 años.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CHARACTERS -->
+<section class="characters" id="characters">
+  <div class="characters-inner">
+    <div class="characters-header">
+      <span class="section-label">Los Protagonistas</span>
+      <h2 class="section-title">Conocé A Los Winchester</h2>
+      <p style="color:var(--muted);max-width:550px;margin:0 auto;font-style:italic;">Pasa el cursor por encima para saber más sobre cada personaje.</p>
+    </div>
+    <div class="char-grid">
+      <div class="char-card">
+        <div class="char-img-wrap">
+          <img src="https://www.thefamouspeople.com/profiles/images/og-jensen-ackles-1804.jpg" alt="Jensen Ackles — Dean Winchester" loading="lazy"/>
+          <div class="char-overlay"></div>
+          <div class="char-info"><div class="char-name">Dean Winchester</div><div class="char-role">Cazador · Hermano Mayor</div></div>
+        </div>
+        <div class="char-desc">
+          <div class="char-name">Dean Winchester</div><div class="char-role">Interpretado por Jensen Ackles</div>
+          <p>Sarcástico, valiente y con una coraza de humor que esconde décadas de dolor. Dean vive para cazar y para proteger a su hermano. Fan del rock clásico, las hamburguesas y la Impala del '67. Su sacrificio define la serie.</p>
+        </div>
+      </div>
+      <div class="char-card">
+        <div class="char-img-wrap">
+          <img src="https://www.thefamouspeople.com/profiles/images/og-jared-padalecki-30402.jpg" alt="Jared Padalecki — Sam Winchester" loading="lazy"/>
+          <div class="char-overlay"></div>
+          <div class="char-info"><div class="char-name">Sam Winchester</div><div class="char-role">Cazador · Hermano Menor</div></div>
+        </div>
+        <div class="char-desc">
+          <div class="char-name">Sam Winchester</div><div class="char-role">Interpretado por Jared Padalecki</div>
+          <p>El alma pensante del dúo. Sam abandonó la vida de cazador para estudiar leyes, pero el destino lo arrastró de vuelta. Empático, inteligente y cargando poderes que no pidió: el contrapeso perfecto de Dean.</p>
+        </div>
+      </div>
+      <div class="char-card">
+        <div class="char-img-wrap">
+          <img src="img/casting/castiel_home.jpg" alt="Misha Collins — Castiel" loading="lazy"/>
+          <div class="char-overlay"></div>
+          <div class="char-info"><div class="char-name">Castiel</div><div class="char-role">Ángel del Señor · Aliado</div></div>
+        </div>
+        <div class="char-desc">
+          <div class="char-name">Castiel</div><div class="char-role">Interpretado por Misha Collins</div>
+          <p>"Soy un ángel del Señor." Castiel irrumpe en la serie para cambiarla para siempre. Un guerrero celestial que aprende a comprender la humanidad a través de los Winchester: serio, torpe en lo social y profundamente leal.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote-section">
+  <div class="quote-inner">
+    <div class="quote-icon">✦</div>
+    <blockquote>"No importa lo que pase, siempre vamos a estar bien porque somos nosotros contra el mundo."</blockquote>
+    <cite>— Dean Winchester, Supernatural</cite>
+  </div>
+</section>
+
+<!-- MONSTERS -->
+<section class="monsters">
+  <div class="monsters-inner">
+    <div class="monsters-header">
+      <span class="section-label">El Bestiario</span>
+      <h2 class="section-title">Lo Que Acecha En Las Sombras</h2>
+    </div>
+    <div class="monster-list">
+      <div class="monster-item"><span class="monster-glyph">👁️</span><span class="monster-name">Demonios</span><p class="monster-desc">Humo negro, ojos amarillos y el mal en estado puro. Los enemigos más recurrentes y peligrosos.</p></div>
+      <div class="monster-item"><span class="monster-glyph">🩸</span><span class="monster-name">Vampiros</span><p class="monster-desc">No brillan al sol. Criaturas de mandíbulas múltiples que cazan en manadas y son mortalmente eficientes.</p></div>
+      <div class="monster-item"><span class="monster-glyph">👼</span><span class="monster-name">Ángeles</span><p class="monster-desc">No son los seres bondadosos que imaginás. Soldados celestes fríos, poderosos y frecuentemente despiadados.</p></div>
+      <div class="monster-item"><span class="monster-glyph">🌑</span><span class="monster-name">Fantasmas</span><p class="monster-desc">Almas atrapadas entre mundos, consumidas por la rabia. Cada uno con una historia oscura que debe resolverse.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BANNER CTA -->
+<section class="banner-cta">
+  <span class="section-label">¿Listo Para Comenzar?</span>
+  <h2 class="section-title">Únete A La Cacería</h2>
+  <p>Más de 327 episodios esperan por vos. Una historia que comenzó con dos hermanos en una carretera oscura y terminó cambiando para siempre lo que puede ser una serie de televisión.</p>
+  <div class="hero-cta">
+    <a href="elenco-dean.html" class="btn btn-primary">Ver El Elenco</a>
+    <a href="#about"      class="btn btn-outline">Volver Al Inicio</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-col">
+      <div class="logo-wrap" style="margin-bottom:.9rem;">
+        <svg class="logo-icon" style="width:40px;height:40px;" viewBox="0 0 100 100" fill="none">
+          <circle cx="50" cy="50" r="47" stroke="#9b1c1c" stroke-width="1.5"/>
+          <polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39" stroke="#c9913a" stroke-width="1.2" fill="none"/>
+          <circle cx="50" cy="50" r="18" stroke="#9b1c1c" stroke-width=".8"/>
+          <circle cx="50" cy="50" r="3" fill="#c9913a" opacity=".8"/>
+        </svg>
+        <div class="logo-text" style="font-size:.95rem;">Supernatural<span class="logo-sub">La Serie Definitiva</span></div>
+      </div>
+      <p class="footer-tagline">"Saving people, hunting things — the family business."<br/>Un tributo a la serie que definió una generación.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="elenco-dean.html">Elenco</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>La Serie</h4>
+      <ul>
+        <li><a href="galeria.html#personajes">Personajes</a></li>
+        <li><a href="galeria.html#criaturas">Criaturas</a></li>
+        <li><a href="galeria.html#momentos">Momentos</a></li>
+        <li><a href="#">Universo Expandido</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Elenco</h4>
+      <ul>
+        <li><a href="elenco-dean.html">Dean Winchester</a></li>
+        <li><a href="elenco-sam.html">Sam Winchester</a></li>
+        <li><a href="elenco-castiel.html">Castiel</a></li>
+        <li><a href="elenco-john.html">John Winchester</a></li>
+        <li><a href="elenco-bobby.html">Bobby Singer</a></li>
+        <li><a href="elenco-lucifer.html">Lucifer</a></li>
+        <li><a href="elenco-crowley.html">Crowley</a></li>
+        <li><a href="elenco-azazel.html">Azazel</a></li>
+        <li><a href="elenco-chuck.html">Chuck</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2025 SupernaturalSerie.com — Todos los derechos reservados.</p>
+    <p class="footer-credits">Diseñado con ♥ por <span>SPN Fan Dev</span> · Contenido fan-made</p>
+  </div>
+  <p class="footer-disclaimer">Este sitio es un proyecto fan-made sin fines de lucro. Supernatural, sus personajes e imágenes son propiedad de Warner Bros. Television, Kripke Enterprises y The CW Network.</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/elenco.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

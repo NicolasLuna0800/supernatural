@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galería — Supernatural</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/galeria.css" />
+  <link rel="stylesheet" href="css/elenco.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header id="site-header">
+  <a class="logo-wrap" href="index.html">
+    <svg class="logo-icon" viewBox="0 0 100 100" fill="none">
+      <circle cx="50" cy="50" r="47" stroke="#9b1c1c" stroke-width="1.5"/>
+      <circle cx="50" cy="50" r="42" stroke="#9b1c1c" stroke-width=".5" stroke-dasharray="3 2"/>
+      <polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39" stroke="#c9913a" stroke-width="1.2" fill="none"/>
+      <circle cx="50" cy="50" r="18" stroke="#9b1c1c" stroke-width=".8"/>
+      <line x1="50" y1="3" x2="50" y2="97" stroke="#9b1c1c" stroke-width=".3" opacity=".4"/>
+      <line x1="3" y1="50" x2="97" y2="50" stroke="#9b1c1c" stroke-width=".3" opacity=".4"/>
+      <circle cx="50" cy="50" r="3" fill="#c9913a" opacity=".8"/>
+    </svg>
+    <div class="logo-text">Supernatural<span class="logo-sub">Desde 2005</span></div>
+  </a>
+  <nav class="nav-desktop">
+    <a href="index.html">Home</a>
+    <div class="nav-dropdown">
+      <a href="elenco-dean.html">Elenco <span class="drop-arrow">▾</span></a>
+            <div class="dropdown-panel">
+        <a href="elenco-dean.html">Dean Winchester</a>
+        <a href="elenco-sam.html">Sam Winchester</a>
+        <a href="elenco-castiel.html">Castiel</a>
+        <a href="elenco-john.html">John Winchester</a>
+        <a href="elenco-bobby.html">Bobby Singer</a>
+        <a href="elenco-lucifer.html">Lucifer</a>
+        <a href="elenco-crowley.html">Crowley</a>
+        <a href="elenco-azazel.html">Azazel</a>
+        <a href="elenco-chuck.html">Chuck</a>
+      </div>
+    </div>
+    <a href="galeria.html" class="active">Galería</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+  <button class="hamburger" id="ham-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mob-nav">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<nav class="nav-mobile" id="mob-nav" aria-hidden="true">
+  <a href="index.html">Home</a>
+  <a href="#" class="mob-elenco-toggle">Elenco <span class="mob-arrow">▾</span></a>
+    <div class="mob-sub">
+  <a href="elenco-dean.html">Dean Winchester</a>
+  <a href="elenco-sam.html">Sam Winchester</a>
+  <a href="elenco-castiel.html">Castiel</a>
+  <a href="elenco-john.html">John Winchester</a>
+  <a href="elenco-bobby.html">Bobby Singer</a>
+  <a href="elenco-lucifer.html">Lucifer</a>
+  <a href="elenco-crowley.html">Crowley</a>
+  <a href="elenco-azazel.html">Azazel</a>
+  <a href="elenco-chuck.html">Chuck</a>
+  </div>
+  <a href="galeria.html" class="active">Galería</a>
+  <a href="contacto.html">Contacto</a>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-glow"></div>
+  <svg class="hero-seal-wrap" viewBox="0 0 500 500" fill="none">
+    <circle cx="250" cy="250" r="240" stroke="#c9913a" stroke-width="2"/>
+    <circle cx="250" cy="250" r="215" stroke="#c9913a" stroke-width=".6"/>
+    <circle cx="250" cy="250" r="180" stroke="#9b1c1c" stroke-width="1.5"/>
+    <polygon points="250,30 310,195 490,195 345,295 400,460 250,360 100,460 155,295 10,195 190,195" stroke="#c9913a" stroke-width="2" fill="none"/>
+    <circle cx="250" cy="250" r="80" stroke="#9b1c1c" stroke-width="1"/>
+    <circle cx="250" cy="250" r="55" stroke="#c9913a" stroke-width=".5" stroke-dasharray="4 3"/>
+  </svg>
+  <div class="hero-content">
+    <span class="eyebrow">Archivo Visual — Los Registros de los Winchester</span>
+    <h1>Galería</h1>
+    <p class="hero-sub">Cada imagen es un fragmento de la oscuridad que Sam y Dean atravesaron. Explorá los personajes, las criaturas y los momentos que definieron 15 años de cacería.</p>
+  </div>
+</section>
+
+<!-- FILTER BAR -->
+<div class="filter-section">
+  <div class="filter-inner">
+    <button class="filter-btn active" data-filter="all">Todos</button>
+    <button class="filter-btn" data-filter="personajes">Personajes</button>
+    <button class="filter-btn" data-filter="criaturas">Criaturas</button>
+    <button class="filter-btn" data-filter="momentos">Momentos</button>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<section class="gallery-section">
+  <div class="filter-count" style="max-width:1300px;margin:0 auto;background:var(--black);border:1px solid var(--line);border-top:none;padding:1.2rem 3rem;display:flex;align-items:center;justify-content:space-between;">
+    <p class="count-text">Mostrando <span id="visible-count">40</span> de <span>40</span> imágenes</p>
+    <div class="divider-rune">✦ · · ✦ · · ✦</div>
+  </div>
+
+  <div class="gallery-grid" id="gallery-grid">
+
+    <!-- ══ PERSONAJES (16) ══ -->
+
+    <!-- portada01 FEATURED -->
+    <div class="gallery-item featured" data-cat="personajes" data-title="La Serie" data-img="img/personajes/portada01.JPG">
+      <img src="img/personajes/portada01.JPG" alt="Portada Supernatural" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <svg class="item-rune" width="34" height="34" viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="47" stroke="#c9913a" stroke-width="1.5"/><polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39" stroke="#c9913a" stroke-width="1.2" fill="none"/><circle cx="50" cy="50" r="14" stroke="#9b1c1c" stroke-width=".8"/></svg>
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Personajes</span>
+        <p class="item-title">La Serie</p>
+      </div>
+    </div>
+
+    <!-- familiaWinchester TALL -->
+    <div class="gallery-item tall" data-cat="personajes" data-title="La Familia Winchester" data-img="img/personajes/familiaWinchester.jpg">
+      <img src="img/personajes/familiaWinchester.jpg" alt="Familia Winchester" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Personajes</span>
+        <p class="item-title">La Familia Winchester</p>
+      </div>
+    </div>
+
+    <!-- samDean01 NORMAL -->
+    <div class="gallery-item" data-cat="personajes" data-title="Sam y Dean" data-img="img/personajes/samDean01.webp">
+      <img src="img/personajes/samDean01.webp" alt="Sam y Dean Winchester" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Personajes</span>
+        <p class="item-title sm">Sam y Dean</p>
+      </div>
+    </div>
+
+    <!-- sanDeam02 NORMAL -->
+    <div class="gallery-item" data-cat="personajes" data-title="Los Winchester" data-img="img/personajes/sanDeam02.jpg">
+      <img src="img/personajes/sanDeam02.jpg" alt="Los Winchester" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Personajes</span>
+        <p class="item-title sm">Los Winchester</p>
+      </div>
+    </div>
+
+    <!-- Dean01 TALL -->
+    <div class="gallery-item tall" data-cat="personajes" data-title="Dean Winchester" data-img="img/personajes/Dean01.webp">
+      <img src="img/personajes/Dean01.webp" alt="Dean Winchester" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <svg class="item-rune" width="28" height="28" viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="47" stroke="#c9913a" stroke-width="1.5"/><polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39" stroke="#c9913a" stroke-width="1.2" fill="none"/></svg>
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Personajes</span>
+        <p class="item-title">Dean Winchester</p>
+      </div>
+    </div>
+
+    <!-- joElen NORMAL -->
+    <div class="gallery-item" data-cat="personajes" data-title="Jo y Ellen Harvelle" data-img="img/personajes/joElen.jpg">
+      <img src="img/personajes/joElen.jpg" alt="Jo y Ellen Harvelle" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Personajes</span>
+        <p class="item-title sm">Jo y Ellen Harvelle</p>
+      </div>
+    </div>
+
+    <!-- joElenSamDean WIDE -->
+    <div class="gallery-item wide" data-cat="personajes" data-title="La Cuadrilla" data-img="img/personajes/joElenSamDean.jpg">
+      <img src="img/personajes/joElenSamDean.jpg" alt="Jo, Ellen, Sam y Dean" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Personajes</span>
+        <p class="item-title">La Cuadrilla</p>
+      </div>
+    </div>
+
+    <!-- castiel01 TALL -->
+    <div class="gallery-item tall" data-cat="personajes" data-title="Castiel" data-img="img/personajes/castiel01.webp">
+      <img src="img/personajes/castiel01.webp" alt="Castiel" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <svg class="item-rune" width="28" height="28" viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="47" stroke="#c9913a" stroke-width="1.5"/><polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39" stroke="#c9913a" stroke-width="1.2" fill="none"/></svg>
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Personajes</span>
+        <p class="item-title">Castiel</p>
+      </div>
+    </div>
+
+    <!-- castiel02 NORMAL -->
+    <div class="gallery-item" data-cat="personajes" data-title="Castiel — El Ángel" data-img="img/personajes/castiel02.jpg">
+      <img src="img/personajes/castiel02.jpg" alt="Castiel el angel" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Personajes</span>
+        <p class="item-title sm">Castiel — El Ángel</p>
+      </div>
+    </div>
+
+    <!-- bobby01 NORMAL -->
+    <div class="gallery-item" data-cat="personajes" data-title="Bobby Singer" data-img="img/personajes/bobby01.jpg">
+      <img src="img/personajes/bobby01.jpg" alt="Bobby Singer" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Personajes</span>
+        <p class="item-title sm">Bobby Singer</p>
+      </div>
+    </div>
+
+    <!-- gabriel01 NORMAL -->
+    <div class="gallery-item" data-cat="personajes" data-title="Gabriel" data-img="img/personajes/gabriel01.webp">
+      <img src="img/personajes/gabriel01.webp" alt="Gabriel" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Personajes</span>
+        <p class="item-title sm">Gabriel</p>
+      </div>
+    </div>
+
+    <!-- lucifer01 TALL -->
+    <div class="gallery-item tall" data-cat="personajes" data-title="Lucifer" data-img="img/personajes/lucifer01.jpg">
+      <img src="img/personajes/lucifer01.jpg" alt="Lucifer" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <svg class="item-rune" width="28" height="28" viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="47" stroke="#c9913a" stroke-width="1.5"/><polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39" stroke="#c9913a" stroke-width="1.2" fill="none"/></svg>
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Personajes</span>
+        <p class="item-title">Lucifer</p>
+      </div>
+    </div>
+
+    <!-- miguel01 NORMAL -->
+    <div class="gallery-item" data-cat="personajes" data-title="El Arcángel Miguel" data-img="img/personajes/miguel01.jfif">
+      <img src="img/personajes/miguel01.jfif" alt="Miguel arcangel" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Personajes</span>
+        <p class="item-title sm">El Arcángel Miguel</p>
+      </div>
+    </div>
+
+    <!-- raphael01 NORMAL -->
+    <div class="gallery-item" data-cat="personajes" data-title="Rafael" data-img="img/personajes/raphael01.webp">
+      <img src="img/personajes/raphael01.webp" alt="Rafael arcangel" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Personajes</span>
+        <p class="item-title sm">Rafael</p>
+      </div>
+    </div>
+
+    <!-- ruffus01 NORMAL -->
+    <div class="gallery-item" data-cat="personajes" data-title="Rufus Turner" data-img="img/personajes/ruffus01.webp">
+      <img src="img/personajes/ruffus01.webp" alt="Rufus Turner" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Personajes</span>
+        <p class="item-title sm">Rufus Turner</p>
+      </div>
+    </div>
+
+    <!-- portada02 WIDE -->
+    <div class="gallery-item wide" data-cat="personajes" data-title="Hermanos en la Oscuridad" data-img="img/personajes/portada02.avif">
+      <img src="img/personajes/portada02.avif" alt="Hermanos en la oscuridad" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Personajes</span>
+        <p class="item-title">Hermanos en la Oscuridad</p>
+      </div>
+    </div>
+
+    <!-- ══ CRIATURAS (14) ══ -->
+
+    <!-- jinetesApocalipsis FEATURED -->
+    <div class="gallery-item featured" data-cat="criaturas" data-title="Los Jinetes del Apocalipsis" data-img="img/criaturas/jinetesApocalipsis.jpg">
+      <img src="img/criaturas/jinetesApocalipsis.jpg" alt="Jinetes del Apocalipsis" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <svg class="item-rune" width="34" height="34" viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="47" stroke="#c9913a" stroke-width="1.5"/><polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39" stroke="#c9913a" stroke-width="1.2" fill="none"/><circle cx="50" cy="50" r="14" stroke="#9b1c1c" stroke-width=".8"/></svg>
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Criaturas</span>
+        <p class="item-title">Los Jinetes del Apocalipsis</p>
+      </div>
+    </div>
+
+    <!-- laMuerte TALL -->
+    <div class="gallery-item tall" data-cat="criaturas" data-title="La Muerte" data-img="img/criaturas/laMuerte.webp">
+      <img src="img/criaturas/laMuerte.webp" alt="La Muerte" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <svg class="item-rune" width="28" height="28" viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="47" stroke="#c9913a" stroke-width="1.5"/><polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39" stroke="#c9913a" stroke-width="1.2" fill="none"/></svg>
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Criaturas</span>
+        <p class="item-title">La Muerte</p>
+      </div>
+    </div>
+
+    <!-- demonio NORMAL -->
+    <div class="gallery-item" data-cat="criaturas" data-title="Demonio" data-img="img/criaturas/demonio.webp">
+      <img src="img/criaturas/demonio.webp" alt="Demonio" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Criaturas</span>
+        <p class="item-title sm">Demonio</p>
+      </div>
+    </div>
+
+    <!-- wendigo TALL -->
+    <div class="gallery-item tall" data-cat="criaturas" data-title="Wendigo" data-img="img/criaturas/wendigo.webp">
+      <img src="img/criaturas/wendigo.webp" alt="Wendigo" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <svg class="item-rune" width="28" height="28" viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="47" stroke="#c9913a" stroke-width="1.5"/><polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39" stroke="#c9913a" stroke-width="1.2" fill="none"/></svg>
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Criaturas</span>
+        <p class="item-title">Wendigo</p>
+      </div>
+    </div>
+
+    <!-- brujas WIDE -->
+    <div class="gallery-item wide" data-cat="criaturas" data-title="Las Brujas" data-img="img/criaturas/brujas.jpg">
+      <img src="img/criaturas/brujas.jpg" alt="Las Brujas" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Criaturas</span>
+        <p class="item-title">Las Brujas</p>
+      </div>
+    </div>
+
+    <!-- vampiro NORMAL -->
+    <div class="gallery-item" data-cat="criaturas" data-title="Vampiro" data-img="img/criaturas/vampiro.webp">
+      <img src="img/criaturas/vampiro.webp" alt="Vampiro" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Criaturas</span>
+        <p class="item-title sm">Vampiro</p>
+      </div>
+    </div>
+
+    <!-- hombreLobo NORMAL -->
+    <div class="gallery-item" data-cat="criaturas" data-title="Hombre Lobo" data-img="img/criaturas/hombreLobo.webp">
+      <img src="img/criaturas/hombreLobo.webp" alt="Hombre Lobo" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Criaturas</span>
+        <p class="item-title sm">Hombre Lobo</p>
+      </div>
+    </div>
+
+    <!-- dios NORMAL -->
+    <div class="gallery-item" data-cat="criaturas" data-title="Chuck — Dios" data-img="img/criaturas/dios.webp">
+      <img src="img/criaturas/dios.webp" alt="Chuck Dios" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Criaturas</span>
+        <p class="item-title sm">Chuck — Dios</p>
+      </div>
+    </div>
+
+    <!-- anticristo NORMAL -->
+    <div class="gallery-item" data-cat="criaturas" data-title="El Anticristo" data-img="img/criaturas/anticristo.jfif">
+      <img src="img/criaturas/anticristo.jfif" alt="El Anticristo" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Criaturas</span>
+        <p class="item-title sm">El Anticristo</p>
+      </div>
+    </div>
+
+    <!-- fenix NORMAL -->
+    <div class="gallery-item" data-cat="criaturas" data-title="El Fénix" data-img="img/criaturas/fenix.jpg">
+      <img src="img/criaturas/fenix.jpg" alt="El Fenix" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Criaturas</span>
+        <p class="item-title sm">El Fénix</p>
+      </div>
+    </div>
+
+    <!-- sirena NORMAL -->
+    <div class="gallery-item" data-cat="criaturas" data-title="La Sirena" data-img="img/criaturas/sirena.jpg">
+      <img src="img/criaturas/sirena.jpg" alt="La Sirena" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Criaturas</span>
+        <p class="item-title sm">La Sirena</p>
+      </div>
+    </div>
+
+    <!-- cambiaformas NORMAL -->
+    <div class="gallery-item" data-cat="criaturas" data-title="Cambiaformas" data-img="img/criaturas/cambiaformas.jpg">
+      <img src="img/criaturas/cambiaformas.jpg" alt="Cambiaformas" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Criaturas</span>
+        <p class="item-title sm">Cambiaformas</p>
+      </div>
+    </div>
+
+    <!-- skinwalker NORMAL -->
+    <div class="gallery-item" data-cat="criaturas" data-title="Skinwalker" data-img="img/criaturas/skinwalker.webp">
+      <img src="img/criaturas/skinwalker.webp" alt="Skinwalker" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Criaturas</span>
+        <p class="item-title sm">Skinwalker</p>
+      </div>
+    </div>
+
+    <!-- duende NORMAL -->
+    <div class="gallery-item" data-cat="criaturas" data-title="El Duende" data-img="img/criaturas/duende.webp">
+      <img src="img/criaturas/duende.webp" alt="El Duende" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Criaturas</span>
+        <p class="item-title sm">El Duende</p>
+      </div>
+    </div>
+
+    <!-- ══ MOMENTOS (10) ══ -->
+
+    <!-- momento04 FEATURED -->
+    <div class="gallery-item featured" data-cat="momentos" data-title="El Peso del Destino" data-img="img/momentos/momento04.webp">
+      <img src="img/momentos/momento04.webp" alt="Momento 04" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <svg class="item-rune" width="34" height="34" viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="47" stroke="#c9913a" stroke-width="1.5"/><polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39" stroke="#c9913a" stroke-width="1.2" fill="none"/><circle cx="50" cy="50" r="14" stroke="#9b1c1c" stroke-width=".8"/></svg>
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Momentos</span>
+        <p class="item-title">El Peso del Destino</p>
+      </div>
+    </div>
+
+    <!-- momento01 TALL -->
+    <div class="gallery-item tall" data-cat="momentos" data-title="El Comienzo" data-img="img/momentos/momento01.jpg">
+      <img src="img/momentos/momento01.jpg" alt="Momento 01" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <svg class="item-rune" width="28" height="28" viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="47" stroke="#c9913a" stroke-width="1.5"/><polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39" stroke="#c9913a" stroke-width="1.2" fill="none"/></svg>
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Momentos</span>
+        <p class="item-title">El Comienzo</p>
+      </div>
+    </div>
+
+    <!-- momento09 NORMAL -->
+    <div class="gallery-item" data-cat="momentos" data-title="El Sacrificio" data-img="img/momentos/momento09.png">
+      <img src="img/momentos/momento09.png" alt="Momento 09" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Momentos</span>
+        <p class="item-title sm">El Sacrificio</p>
+      </div>
+    </div>
+
+    <!-- momento02 WIDE -->
+    <div class="gallery-item wide" data-cat="momentos" data-title="Hermanos Para Siempre" data-img="img/momentos/momento02.jpg">
+      <img src="img/momentos/momento02.jpg" alt="Momento 02" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Momentos</span>
+        <p class="item-title">Hermanos Para Siempre</p>
+      </div>
+    </div>
+
+    <!-- momento03 WIDE -->
+    <div class="gallery-item wide" data-cat="momentos" data-title="La Batalla Final" data-img="img/momentos/momento03.webp">
+      <img src="img/momentos/momento03.webp" alt="Momento 03" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Momentos</span>
+        <p class="item-title">La Batalla Final</p>
+      </div>
+    </div>
+
+    <!-- momento05 NORMAL -->
+    <div class="gallery-item" data-cat="momentos" data-title="La Despedida" data-img="img/momentos/momento05.webp">
+      <img src="img/momentos/momento05.webp" alt="Momento 05" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Momentos</span>
+        <p class="item-title sm">La Despedida</p>
+      </div>
+    </div>
+
+    <!-- momento06 NORMAL -->
+    <div class="gallery-item" data-cat="momentos" data-title="La Cacería" data-img="img/momentos/momento06.jpg">
+      <img src="img/momentos/momento06.jpg" alt="Momento 06" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Momentos</span>
+        <p class="item-title sm">La Cacería</p>
+      </div>
+    </div>
+
+    <!-- momento07 NORMAL -->
+    <div class="gallery-item" data-cat="momentos" data-title="Unidos" data-img="img/momentos/momento07.jpg">
+      <img src="img/momentos/momento07.jpg" alt="Momento 07" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Momentos</span>
+        <p class="item-title sm">Unidos</p>
+      </div>
+    </div>
+
+    <!-- momento08 NORMAL -->
+    <div class="gallery-item" data-cat="momentos" data-title="El Regreso" data-img="img/momentos/momento08.jpg">
+      <img src="img/momentos/momento08.jpg" alt="Momento 08" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Momentos</span>
+        <p class="item-title sm">El Regreso</p>
+      </div>
+    </div>
+
+    <!-- momento10 NORMAL -->
+    <div class="gallery-item" data-cat="momentos" data-title="Sin Retorno" data-img="img/momentos/momento10.jpg">
+      <img src="img/momentos/momento10.jpg" alt="Momento 10" loading="lazy"/>
+      <div class="item-vignette"></div>
+      <div class="item-overlay">
+        <div class="item-expand">⤢</div>
+        <span class="item-category">Momentos</span>
+        <p class="item-title sm">Sin Retorno</p>
+      </div>
+    </div>
+
+  </div><!-- /gallery-grid -->
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <svg class="lb-seal" viewBox="0 0 500 500" fill="none">
+    <circle cx="250" cy="250" r="240" stroke="#c9913a" stroke-width="1.5"/>
+    <polygon points="250,30 310,195 490,195 345,295 400,460 250,360 100,460 155,295 10,195 190,195" stroke="#c9913a" stroke-width="1.5" fill="none"/>
+    <circle cx="250" cy="250" r="80" stroke="#9b1c1c" stroke-width="1"/>
+  </svg>
+  <button class="lb-close" id="lb-close">✕</button>
+  <div class="lb-main">
+    <button class="lb-nav lb-prev" id="lb-prev">‹</button>
+    <img id="lb-img" src="" alt="" />
+    <button class="lb-nav lb-next" id="lb-next">›</button>
+  </div>
+  <div class="lb-caption">
+    <span class="item-category" id="lb-cat"></span>
+    <p class="item-title" id="lb-title"></p>
+    <span class="lb-counter" id="lb-counter"></span>
+  </div>
+</div>
+
+<!-- QUOTE STRIP -->
+<section class="quote-strip">
+  <blockquote>"No se puede tener todo. ¿Adónde metería uno el resto?"</blockquote>
+  <cite>— Dean Winchester, Supernatural</cite>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-col">
+      <div class="logo-wrap" style="margin-bottom:.9rem;">
+        <svg class="logo-icon" style="width:40px;height:40px;" viewBox="0 0 100 100" fill="none">
+          <circle cx="50" cy="50" r="47" stroke="#9b1c1c" stroke-width="1.5"/>
+          <polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39" stroke="#c9913a" stroke-width="1.2" fill="none"/>
+          <circle cx="50" cy="50" r="18" stroke="#9b1c1c" stroke-width=".8"/>
+          <circle cx="50" cy="50" r="3" fill="#c9913a" opacity=".8"/>
+        </svg>
+        <div class="logo-text" style="font-size:.95rem;">Supernatural<span class="logo-sub">La Serie Definitiva</span></div>
+      </div>
+      <p class="footer-tagline">"Saving people, hunting things — the family business."<br/>Un tributo a la serie que definió una generación.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="elenco-dean.html">Elenco</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>La Serie</h4>
+      <ul>
+        <li><a href="galeria.html#personajes">Personajes</a></li>
+        <li><a href="galeria.html#criaturas">Criaturas</a></li>
+        <li><a href="galeria.html#momentos">Momentos</a></li>
+        <li><a href="#">Universo Expandido</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Elenco</h4>
+      <ul>
+        <li><a href="elenco-dean.html">Dean Winchester</a></li>
+        <li><a href="elenco-sam.html">Sam Winchester</a></li>
+        <li><a href="elenco-castiel.html">Castiel</a></li>
+        <li><a href="elenco-john.html">John Winchester</a></li>
+        <li><a href="elenco-bobby.html">Bobby Singer</a></li>
+        <li><a href="elenco-lucifer.html">Lucifer</a></li>
+        <li><a href="elenco-crowley.html">Crowley</a></li>
+        <li><a href="elenco-azazel.html">Azazel</a></li>
+        <li><a href="elenco-chuck.html">Chuck</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2025 SupernaturalSerie.com — Todos los derechos reservados.</p>
+    <p class="footer-credits">Diseñado con ♥ por <span>SPN Fan Dev</span> · Contenido fan-made</p>
+  </div>
+  <p class="footer-disclaimer">Este sitio es un proyecto fan-made sin fines de lucro. Supernatural, sus personajes e imágenes son propiedad de Warner Bros. Television, Kripke Enterprises y The CW Network.</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/elenco.js"></script>
+<script src="js/galeria.js"></script>
+</body>
+</html>

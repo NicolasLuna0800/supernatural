@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto — Supernatural</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/contacto.css" />
+  <link rel="stylesheet" href="css/elenco.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════
+     HEADER
+══════════════════════════════════ -->
+<header id="site-header">
+  <a class="logo-wrap" href="index.html">
+    <svg class="logo-icon" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="50" cy="50" r="47" stroke="#9b1c1c" stroke-width="1.5"/>
+      <circle cx="50" cy="50" r="42" stroke="#9b1c1c" stroke-width=".5" stroke-dasharray="3 2"/>
+      <polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39"
+               stroke="#c9913a" stroke-width="1.2" fill="none"/>
+      <circle cx="50" cy="50" r="18" stroke="#9b1c1c" stroke-width=".8"/>
+      <line x1="50" y1="3" x2="50" y2="97" stroke="#9b1c1c" stroke-width=".3" opacity=".4"/>
+      <line x1="3" y1="50" x2="97" y2="50" stroke="#9b1c1c" stroke-width=".3" opacity=".4"/>
+      <circle cx="50" cy="50" r="3" fill="#c9913a" opacity=".8"/>
+    </svg>
+    <div class="logo-text">
+      Supernatural
+      <span class="logo-sub">Desde 2005</span>
+    </div>
+  </a>
+
+  <nav class="nav-desktop">
+    <a href="index.html">Home</a>
+    <div class="nav-dropdown">
+      <a href="elenco-dean.html">Elenco <span class="drop-arrow">▾</span></a>
+            <div class="dropdown-panel">
+        <a href="elenco-dean.html">Dean Winchester</a>
+        <a href="elenco-sam.html">Sam Winchester</a>
+        <a href="elenco-castiel.html">Castiel</a>
+        <a href="elenco-john.html">John Winchester</a>
+        <a href="elenco-bobby.html">Bobby Singer</a>
+        <a href="elenco-lucifer.html">Lucifer</a>
+        <a href="elenco-crowley.html">Crowley</a>
+        <a href="elenco-azazel.html">Azazel</a>
+        <a href="elenco-chuck.html">Chuck</a>
+      </div>
+    </div>
+    <a href="galeria.html">Galería</a>
+    <a href="contacto.html" class="active">Contacto</a>
+  </nav>
+
+  <button class="hamburger" id="ham-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mob-nav">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<nav class="nav-mobile" id="mob-nav" aria-hidden="true">
+  <a href="index.html">Home</a>
+  <a href="#" class="mob-elenco-toggle">Elenco <span class="mob-arrow">▾</span></a>
+    <div class="mob-sub">
+  <a href="elenco-dean.html">Dean Winchester</a>
+  <a href="elenco-sam.html">Sam Winchester</a>
+  <a href="elenco-castiel.html">Castiel</a>
+  <a href="elenco-john.html">John Winchester</a>
+  <a href="elenco-bobby.html">Bobby Singer</a>
+  <a href="elenco-lucifer.html">Lucifer</a>
+  <a href="elenco-crowley.html">Crowley</a>
+  <a href="elenco-azazel.html">Azazel</a>
+  <a href="elenco-chuck.html">Chuck</a>
+  </div>
+  <a href="galeria.html">Galería</a>
+  <a href="contacto.html" class="active">Contacto</a>
+</nav>
+
+<!-- ══════════════════════════════════
+     PAGE HERO
+══════════════════════════════════ -->
+<section class="page-hero">
+  <div class="page-hero-grid"></div>
+  <div class="page-hero-glow"></div>
+
+  <!-- Mini rotating seal watermark -->
+  <svg class="page-hero-seal" viewBox="0 0 500 500" fill="none">
+    <circle cx="250" cy="250" r="240" stroke="#c9913a" stroke-width="2"/>
+    <circle cx="250" cy="250" r="210" stroke="#c9913a" stroke-width=".5"/>
+    <circle cx="250" cy="250" r="175" stroke="#9b1c1c" stroke-width="1.5"/>
+    <polygon points="250,30 310,195 490,195 345,295 400,460 250,360 100,460 155,295 10,195 190,195"
+             stroke="#c9913a" stroke-width="2" fill="none"/>
+    <circle cx="250" cy="250" r="80" stroke="#9b1c1c" stroke-width="1"/>
+    <circle cx="250" cy="250" r="55" stroke="#c9913a" stroke-width=".5" stroke-dasharray="4 3"/>
+  </svg>
+
+  <div class="page-hero-content">
+    <span class="page-hero-eyebrow">Transmisión Abierta — Canal de los Cazadores</span>
+    <h1>Contacto</h1>
+    <p class="page-hero-sub">
+      ¿Tenés una consulta, una teoría loca sobre el Apocalipsis o simplemente querés hablar de la serie?
+      Dejá tu mensaje. Los Winchester siempre atienden el teléfono.
+    </p>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════
+     CONTACT SECTION
+══════════════════════════════════ -->
+<section class="contact-section">
+  <div class="contact-wrapper">
+
+    <!-- LEFT: info panel -->
+    <div class="contact-info">
+      <span class="section-label">Antes de comenzar</span>
+      <h2>Abrí El Ritual De Contacto</h2>
+      <p>
+        Esta página está construida por fans, para fans. Toda consulta es bienvenida: desde errores en el sitio hasta recomendaciones, fan art que quieras compartir o simplemente tu necesidad de hablar con alguien sobre el final de la temporada 5.
+      </p>
+      <p>
+        Respondemos en un plazo de 24 a 48 horas. O cuando Dean termine de comer su hamburguesa, lo que ocurra primero.
+      </p>
+
+      <div class="ritual-box">
+        <h4>Protocolo del Cazador</h4>
+        <ul class="ritual-list">
+          <li>Completá todos los campos marcados con <span style="color:var(--red-hot)">*</span></li>
+          <li>Usá un mail válido para que podamos responderte</li>
+          <li>No compartimos tu información con terceros ni con demonios</li>
+          <li>Todo el contenido es fan-made y sin fines de lucro</li>
+          <li>Si encontraste un error en la página, describilo con detalle</li>
+        </ul>
+      </div>
+
+      <div class="info-seal">
+        <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="47" stroke="#c9913a" stroke-width="1"/>
+          <circle cx="50" cy="50" r="38" stroke="#9b1c1c" stroke-width=".6"/>
+          <polygon points="50,10 60,37 90,37 67,55 76,82 50,65 24,82 33,55 10,37 40,37"
+                   stroke="#c9913a" stroke-width=".9" fill="none"/>
+          <circle cx="50" cy="50" r="15" stroke="#9b1c1c" stroke-width=".6"/>
+          <circle cx="50" cy="50" r="2.5" fill="#c9913a" opacity=".7"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- RIGHT: form -->
+    <div class="contact-form-wrap">
+
+      <!-- Actual form -->
+      <form id="contact-form" novalidate>
+        <div class="form-grid">
+
+          <!-- BLOQUE 1: Datos personales -->
+          <div class="form-section-title">Identificación del Cazador</div>
+
+          <div class="form-group">
+            <label for="nombre">Nombre <span class="required">*</span></label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej: Sam" required />
+          </div>
+
+          <div class="form-group">
+            <label for="apellido">Apellido <span class="required">*</span></label>
+            <input type="text" id="apellido" name="apellido" placeholder="Ej: Winchester" required />
+          </div>
+
+          <div class="form-group full">
+            <label for="email">Email de contacto <span class="required">*</span></label>
+            <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required />
+          </div>
+
+          <div class="form-divider"></div>
+
+          <!-- BLOQUE 2: Info de fan -->
+          <div class="form-section-title">Tu relación con la serie</div>
+
+          <div class="form-group">
+            <label for="estado">¿Ya viste la serie? <span class="required">*</span></label>
+            <div class="select-wrap">
+              <select id="estado" name="estado" required>
+                <option value="" disabled selected>Seleccioná...</option>
+                <option value="nunca">Nunca la vi — recién me interesé</option>
+                <option value="comenzando">La estoy comenzando ahora</option>
+                <option value="avanzado">La estoy viendo (temporadas avanzadas)</option>
+                <option value="completa">La vi completa</option>
+                <option value="rewatching">La estoy reviendo (ya la terminé)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="temporada">Temporada favorita</label>
+            <div class="select-wrap">
+              <select id="temporada" name="temporada">
+                <option value="" disabled selected>Seleccioná...</option>
+                <option>Temporada 1 — El comienzo</option>
+                <option>Temporada 2 — Las puertas del infierno</option>
+                <option>Temporada 3 — El trato con el demonio</option>
+                <option>Temporada 4 — Los ángeles llegan</option>
+                <option>Temporada 5 — El Apocalipsis</option>
+                <option>Temporada 6 — El alma perdida</option>
+                <option>Temporada 7 — Los Leviatanes</option>
+                <option>Temporada 8 — El cierre del infierno</option>
+                <option>Temporada 9 — Caída de ángeles</option>
+                <option>Temporada 10 — La Marca de Caín</option>
+                <option>Temporada 11 — La Oscuridad</option>
+                <option>Temporada 12 — Los Hombres de Letras</option>
+                <option>Temporada 13 — El mundo alternativo</option>
+                <option>Temporada 14 — Michael</option>
+                <option>Temporada 15 — El final del camino</option>
+                <option>Aún no tengo favorita</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Personajes favoritos -->
+          <div class="form-group full">
+            <label>Personajes favoritos (podés elegir varios)</label>
+            <div class="char-checks">
+              <label class="check-item"><input type="checkbox" name="personaje" value="dean"><span>Dean Winchester</span></label>
+              <label class="check-item"><input type="checkbox" name="personaje" value="sam"><span>Sam Winchester</span></label>
+              <label class="check-item"><input type="checkbox" name="personaje" value="castiel"><span>Castiel</span></label>
+              <label class="check-item"><input type="checkbox" name="personaje" value="bobby"><span>Bobby Singer</span></label>
+              <label class="check-item"><input type="checkbox" name="personaje" value="crowley"><span>Crowley</span></label>
+              <label class="check-item"><input type="checkbox" name="personaje" value="rowena"><span>Rowena</span></label>
+              <label class="check-item"><input type="checkbox" name="personaje" value="jack"><span>Jack Kline</span></label>
+              <label class="check-item"><input type="checkbox" name="personaje" value="otro"><span>Otro</span></label>
+            </div>
+          </div>
+
+          <!-- Rating -->
+          <div class="form-group full">
+            <label>¿Cómo calificarías la serie? (tu impresión hasta ahora)</label>
+            <div class="stars-wrap">
+              <input type="radio" id="s5" name="rating" value="5"><label for="s5" title="5 — Obra maestra">★</label>
+              <input type="radio" id="s4" name="rating" value="4"><label for="s4" title="4 — Muy buena">★</label>
+              <input type="radio" id="s3" name="rating" value="3"><label for="s3" title="3 — Buena">★</label>
+              <input type="radio" id="s2" name="rating" value="2"><label for="s2" title="2 — Regular">★</label>
+              <input type="radio" id="s1" name="rating" value="1"><label for="s1" title="1 — No me convenció">★</label>
+            </div>
+          </div>
+
+          <div class="form-divider"></div>
+
+          <!-- BLOQUE 3: Mensaje -->
+          <div class="form-section-title">Tu mensaje</div>
+
+          <div class="form-group">
+            <label for="tipo">Tipo de consulta <span class="required">*</span></label>
+            <div class="select-wrap">
+              <select id="tipo" name="tipo" required>
+                <option value="" disabled selected>Seleccioná...</option>
+                <option value="consulta">Consulta general</option>
+                <option value="sugerencia">Sugerencia para el sitio</option>
+                <option value="error">Reportar un error</option>
+                <option value="fanmail">Fan mail / Agradecimiento</option>
+                <option value="teoria">Compartir una teoría</option>
+                <option value="fanart">Propuesta de Fan Art</option>
+                <option value="otro">Otro</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="asunto">Asunto</label>
+            <input type="text" id="asunto" name="asunto" placeholder="Resumen breve de tu mensaje" />
+          </div>
+
+          <div class="form-group full">
+            <label for="mensaje">Tu mensaje <span class="required">*</span></label>
+            <textarea id="mensaje" name="mensaje"
+              placeholder="Escribí lo que quieras... Una teoría, una consulta, un error que encontraste, o simplemente tu opinión sobre la serie. Acá sos libre de expresarte."
+              required></textarea>
+          </div>
+
+          <!-- Submit row -->
+          <div class="form-submit">
+            <p class="form-note">Los campos con <span style="color:var(--red-hot)">*</span> son obligatorios.</p>
+            <button type="submit" class="btn-submit">
+              Enviar Transmisión
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </div>
+
+        </div><!-- /form-grid -->
+      </form>
+
+      <!-- Success message (shown after submit) -->
+      <div class="form-success" id="form-success">
+        <div class="success-seal">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="47" stroke="#9b1c1c" stroke-width="1.5"/>
+            <polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39"
+                     stroke="#c9913a" stroke-width="1.2" fill="none"/>
+            <circle cx="50" cy="50" r="18" stroke="#9b1c1c" stroke-width=".8"/>
+            <polyline points="38,50 47,59 63,43" stroke="#c9913a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3>Transmisión Enviada</h3>
+        <p>
+          Tu mensaje llegó a la sede de los Cazadores.<br/>
+          Te respondemos en menos de 48 horas — o antes de que el próximo demonio aparezca.
+        </p>
+        <p style="margin-top:2rem;">
+          <a href="index.html" style="font-family:'Cinzel',serif;font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--amber);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:3px;">
+            ← Volver al Home
+          </a>
+        </p>
+      </div>
+
+    </div><!-- /contact-form-wrap -->
+  </div><!-- /contact-wrapper -->
+</section>
+
+<!-- ══════════════════════════════════
+     QUOTE BAR
+══════════════════════════════════ -->
+<section class="contact-quote">
+  <blockquote>
+    "Nos ponemos en contacto con lo desconocido para que el mundo pueda seguir durmiendo tranquilo."
+  </blockquote>
+  <cite>— Bobby Singer, Supernatural</cite>
+</section>
+
+<!-- ══════════════════════════════════
+     FOOTER
+══════════════════════════════════ -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-col">
+      <div class="logo-wrap" style="margin-bottom:.9rem;">
+        <svg class="logo-icon" style="width:40px;height:40px;" viewBox="0 0 100 100" fill="none">
+          <circle cx="50" cy="50" r="47" stroke="#9b1c1c" stroke-width="1.5"/>
+          <polygon points="50,8 61,39 95,39 68,59 79,90 50,70 21,90 32,59 5,39 39,39" stroke="#c9913a" stroke-width="1.2" fill="none"/>
+          <circle cx="50" cy="50" r="18" stroke="#9b1c1c" stroke-width=".8"/>
+          <circle cx="50" cy="50" r="3" fill="#c9913a" opacity=".8"/>
+        </svg>
+        <div class="logo-text" style="font-size:.95rem;">Supernatural<span class="logo-sub">La Serie Definitiva</span></div>
+      </div>
+      <p class="footer-tagline">"Saving people, hunting things — the family business."<br/>Un tributo a la serie que definió una generación.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Navegación</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="elenco-dean.html">Elenco</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>La Serie</h4>
+      <ul>
+        <li><a href="galeria.html#personajes">Personajes</a></li>
+        <li><a href="galeria.html#criaturas">Criaturas</a></li>
+        <li><a href="galeria.html#momentos">Momentos</a></li>
+        <li><a href="#">Universo Expandido</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Elenco</h4>
+      <ul>
+        <li><a href="elenco-dean.html">Dean Winchester</a></li>
+        <li><a href="elenco-sam.html">Sam Winchester</a></li>
+        <li><a href="elenco-castiel.html">Castiel</a></li>
+        <li><a href="elenco-john.html">John Winchester</a></li>
+        <li><a href="elenco-bobby.html">Bobby Singer</a></li>
+        <li><a href="elenco-lucifer.html">Lucifer</a></li>
+        <li><a href="elenco-crowley.html">Crowley</a></li>
+        <li><a href="elenco-azazel.html">Azazel</a></li>
+        <li><a href="elenco-chuck.html">Chuck</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2025 SupernaturalSerie.com — Todos los derechos reservados.</p>
+    <p class="footer-credits">Diseñado con ♥ por <span>SPN Fan Dev</span> · Contenido fan-made</p>
+  </div>
+  <p class="footer-disclaimer">Este sitio es un proyecto fan-made sin fines de lucro. Supernatural, sus personajes e imágenes son propiedad de Warner Bros. Television, Kripke Enterprises y The CW Network.</p>
+</footer>
+
+<!-- ══════════════════════════════════
+     SCRIPTS
+══════════════════════════════════ -->
+
+<script src="js/main.js"></script>
+<script src="js/elenco.js"></script>
+<script src="js/contacto.js"></script>
+</body>
+</html>
